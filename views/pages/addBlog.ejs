@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="/styles/index.css"> -->
+    <title>Add a Blog</title>
+</head>
+<body class="add-blog">
+    <%- include("../partials/navbar.ejs") %>
+    <form action="/submit" method="POST">
+        <label for="">Enter a Blog post</label>
+        <br>
+        <textarea type="text" name="text"></textarea>
+        <br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

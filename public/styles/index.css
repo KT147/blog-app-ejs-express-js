@@ -1,0 +1,36 @@
+/* body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+
+
+.blogs-container{
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 3rem;
+    margin-top: 50px;
+}
+
+.blog-card {
+    display: flex;          
+    justify-content: space-between; 
+    align-items: center;    
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 1rem;
+    width: 60%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.blog {
+    text-decoration: none;
+    color: black;
+}
+
+.delete-button{
+    border-radius: 10%;
+}

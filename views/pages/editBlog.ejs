@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="/styles/index.css"> -->
+    <title>Add a Blog</title>
+</head>
+<body class="add-blog">
+    <%- include("../partials/navbar.ejs") %>
+    <% if (locals.post) { %>
+        <form action="/edit/<%= id %>" method="POST">
+            <label>Edit Post</label>
+            <br>
+            <textarea name="text"><%= post %></textarea>
+            <br>
+            <button type="submit">Save</button>
+        </form>
+      <% } else { %>
+        <div>Nothing to show here</div>
+      <% } %>
+</body>
+</html>
